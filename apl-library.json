@@ -1,20 +1,20 @@
 {
-  "name": "mock_firestore",
-  "package": "mock-firestore",
-  "version": "1.0.0",
-  "title": "مكتبة mock_firestore — مكتبة mockfirestore للغة APL للغة APL",
-  "description": "مكتبة mockfirestore للغة APL. كلمات عربية للغة APL تلف حزمة mockfirestore.",
-  "entry": "mock_firestore_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mock-firestore"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mock_firestore"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mock_firestore"
+ "name": "mock_firestore",
+ "package": "mock-firestore",
+ "version": "1.0.0",
+ "title": "مكتبة mock_firestore للغة APL",
+ "description": "مكتبة mockfirestore للغة APL. كلمات عربية للغة APL تلف حزمة mockfirestore.",
+ "entry": "mock_firestore_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mock-firestore"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mock_firestore"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mock_firestore"
 }
